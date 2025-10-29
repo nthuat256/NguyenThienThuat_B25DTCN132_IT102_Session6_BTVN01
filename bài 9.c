@@ -17,22 +17,10 @@ int main() {
             case 1:
                 printf("Nhap so thu nhat: ");
                 scanf("%d", &a);
-                if (a<1) {
-		printf("Loi: He so luong phai lon hon 0!\n");
-    	return 0;
-	}
                 printf("Nhap so thu hai: ");
                 scanf("%d", &b);
-                if (b<1) {
-		printf("Loi: He so luong phai lon hon 0!\n");
-    	return 0;
-	}
                 printf("Nhap so thu ba: ");
                 scanf("%d", &c);
-                if (c<1) {
-		printf("Loi: He so luong phai lon hon 0!\n");
-    	return 0;
-	}
                 daNhap = 1;
                 break;
             case 2:
@@ -76,4 +64,3 @@ int main() {
     } while (choice != 6);
     return 0;
 }
-
